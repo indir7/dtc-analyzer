@@ -17,7 +17,7 @@
 Нужен Python 3.9+.
 
 ```bash
-git clone https://github.com/<ваш-логин>/dtc-analyzer.git
+git clone https://github.com/<indira7>/dtc-analyzer.git
 cd dtc-analyzer
 python3 -m pip install -r requirements.txt
 python3 -m streamlit run app.py
