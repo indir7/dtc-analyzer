@@ -6,7 +6,7 @@ version: "1.0.0"
 date-released: "2026-12-16"
 license: MIT
 authors:
-  - family-names: "Фамилия"
-    given-names: "Имя"
+  - family-names: "Yedige"
+    given-names: "Indira"
     affiliation: "Казахстанско-Британский технический университет (КБТУ)"
 # repository-code: "https://github.com/<ваш-логин>/dtc-analyzer"
